@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "pocketbase": {
+      "command": "node",
+      "args": ["path/to/pocketbase-mcp/dist/index.js"],
+      "env": {
+        "POCKETBASE_URL": "https://your-instance.pocketbase.io",
+        "POCKETBASE_IDENTITY": "your-email@example.com",
+        "POCKETBASE_PASSWORD": "your-password"
+      }
+    }
+  }
+}
+

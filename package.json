@@ -1,0 +1,33 @@
+{
+  "name": "pocketbase-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Pocketbase authentication and operations",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "pocketbase-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "pocketbase",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "dotenv": "^17.2.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
